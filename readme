@@ -1,0 +1,26 @@
+# 🌤️ Weather App
+
+A simple and responsive **Weather App** built using **HTML, CSS, and JavaScript** that fetches real-time weather data from a public **Weather API**.  
+Users can search for any city to view its current weather details like temperature, humidity, wind speed, and weather condition.
+
+---
+
+## 🚀 Features
+
+- 🌎 Search weather by city name  
+- 🌡️ Displays temperature, humidity, and wind speed  
+- ☁️ Dynamic weather icons based on conditions  
+- ⚠️ Error handling for invalid city names  
+- 📱 Responsive design (works on mobile and desktop)
+
+---
+
+## 🧰 Tech Stack
+
+- **HTML5** – Structure of the webpage  
+- **CSS3** – Styling and layout  
+- **JavaScript (ES6)** – Logic and API integration  
+- **OpenWeatherMap API** (or any weather API you used)
+
+---
+
